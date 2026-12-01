@@ -25,6 +25,7 @@
 
 ## ページ
 - [トップ](https://valhalla-nagoya.com/): 店舗情報・料金・よくある質問
+- [English](https://valhalla-nagoya.com/en/): 外国人のお客様向けの英語ページ（English page for international visitors）
 - [はじめてのポーカー講習](https://valhalla-nagoya.com/beginner/): 初心者講習の内容と流れ
 - [バカラ・ブラックジャック](https://valhalla-nagoya.com/baccarat-blackjack/): 遊び方と料金
 - [ひとりで行く方へ](https://valhalla-nagoya.com/solo/): おひとりさまの来店ガイド
